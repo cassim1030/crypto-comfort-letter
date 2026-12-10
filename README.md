@@ -7,6 +7,7 @@
 make.fun entry for **Write the Letter a Friend Needs After Their First
 Crypto Mistake**
 (`u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b`).
+Bounty page: https://make.fun/bounty/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b
 
 One short, warm letter to a friend who has just made their first crypto
 mistake: it names how the mistake feels, passes on exactly one honest
